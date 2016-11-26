@@ -1,4 +1,4 @@
-# Package backup for pacman(package manager for Arch Linux)
+# Package backup tool for Arch Linux
 ## Usage
 ### Backup
 ```bash
