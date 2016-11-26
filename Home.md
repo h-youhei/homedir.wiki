@@ -1,1 +1,1 @@
-[[package backup for pacman|package backup]]
+[[package backup for Arch Linux|package backup]]
