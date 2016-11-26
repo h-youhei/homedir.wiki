@@ -2,8 +2,7 @@
 ## Usage
 ### Backup
 ```bash
-cd path_to_this_repository
-./package-backup.sh path_to_your_backup
+package-backup.sh path_to_your_backup
 ```
 
 ### Restore
